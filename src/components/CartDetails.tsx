@@ -158,7 +158,7 @@ const CartDetails = () => {
             <button className="w-full h-12.5 py-2.5 text-center text-4 font-medium text-[#0F2CC2] bg-[#eff6ff] border border-[#0F2CC2] rounded-sm hover:bg-slate-100  cursor-pointer">
               Add Coupon Code
             </button>
-            <button className="w-full h-12.5 py-2.5 text-center text-4 font-medium text-white bg-[#0c28b7] border border-slate-400 rounded hover:bg-blue-800  cursor-pointer">
+            <button className="w-full h-12.5 py-2.5 text-center text-4 font-medium text-white bg-[#0c28b7] border border-slate-400 rounded hover:bg-indigo-700  cursor-pointer">
               Checkout
             </button>
           </div>
@@ -193,7 +193,7 @@ const CartDetails = () => {
               className="h-11 w-full mt- rounded-md border border-[#4B5563] px-3 text-[14px]  placeholder:text-[#98A2B3]"
             />
           </div>
-          <button className="bg-[#1447e6] w-full h-12 text-white mt-3">Place Order</button>
+          <button className="bg-[#1447e6] w-full h-12 text-white mt-3 hover:cursor-pointer hover:bg-indigo-700" >Place Order</button>
         </div>
       </section>
     </div>

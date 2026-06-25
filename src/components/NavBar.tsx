@@ -3,7 +3,7 @@ import React from 'react'
 
 const NavBar = () => {
   return (
-    <section className="bg-[#ecebfc] ">
+    <section className="mx-20 sticky top-0 bg-transparent">
 <div className="flex items-center justify-start w-[437px] h-[56px] p-4
  bg-white rounded-sm m-">
   <div className="flex items-center gap-2">
