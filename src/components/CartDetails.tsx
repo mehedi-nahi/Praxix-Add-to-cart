@@ -117,7 +117,7 @@ const CartDetails = () => {
       </section>
       <section className="flex flex-col w-206.75 mr-5">
         <div className="my-6 rounded-xl bg-white w-full flex flex-col p-6 h-135.75 ">
-          <div className="border-b border-gray-800 pb-4">
+          <div className="border-b border-gray-800 pb-4"> 
             <p className="font-['Baloo_Da_2'] font-medium text-[18px]">
               অর্ডারের বিস্তারিত
             </p>
@@ -147,7 +147,7 @@ const CartDetails = () => {
           </div>
           <div className="flex justify-between border-b border-gray-800 pb-4">
             <p>Total VAT</p>
-            <span> ৳ 60/- </span>
+            <span> ৳ 60/- </span>    
           </div>
           <div className="h-px w-full bg-slate-500"></div>
           <div className="flex justify-between py-4 font-medium">

@@ -4,6 +4,7 @@ import BodyMain from './components/BodyMain.tsx'
 import ContentMain from './components/ContentMain.tsx'
 import CartProducts from './components/CartProducts.tsx'
 import CartDetails from './components/CartDetails.tsx'
+import OrderDetails from './components/OrderDetails'
 
 function App() {
 
@@ -14,6 +15,7 @@ function App() {
     <ContentMain/>
     <CartProducts/>
     <CartDetails/>
+    <OrderDetails/>
       </>
   )
 }
