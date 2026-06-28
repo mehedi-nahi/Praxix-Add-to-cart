@@ -5,6 +5,7 @@ import ContentMain from './components/ContentMain.tsx'
 import CartProducts from './components/CartProducts.tsx'
 import CartDetails from './components/CartDetails.tsx'
 import OrderDetails from './components/OrderDetails'
+import SideNav from './components/SideNav.tsx'
 
 function App() {
 
@@ -16,6 +17,7 @@ function App() {
     <CartProducts/>
     <CartDetails/>
     <OrderDetails/>
+    <SideNav/>
       </>
   )
 }

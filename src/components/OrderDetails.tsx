@@ -153,7 +153,7 @@ const OrderDetails = () => {
                 <p className="font-medium text-xl ">অর্ডারের অবস্থা</p>
               </div>
 
-              <div className="h-px w-full bg-slate-500 mt-6 mb-6 "></div>
+              <div className="h-px w-full bg-slate-500 mt-2 mb-6 "></div>
 
               <div className=" mb-1 flex relative ">
                 <div className="w-px  bg-slate-500 z-0 absolute top-[26px] left-[21px] h-[70vh]"></div>
@@ -186,7 +186,7 @@ const OrderDetails = () => {
                   </div>
                 </div>
 
-                                <div className="flex z-1 absolute top-60 left-2 gap-3">
+                <div className="flex z-1 absolute top-60 left-2 gap-3">
                   <div>
                     <img
                       src="\src\assets\cil-check-circle (1).png"
@@ -195,11 +195,10 @@ const OrderDetails = () => {
                   </div>
                   <div className="flex flex-col ">
                     <p className="text-4 font-regular">প্যাকেজিং </p>
-
                   </div>
-                </div> 
+                </div>
 
-                                <div className="flex z-1 absolute top-90 left-2 gap-3">
+                <div className="flex z-1 absolute top-90 left-2 gap-3">
                   <div>
                     <img
                       src="\src\assets\cil-check-circle (1).png"
@@ -207,13 +206,13 @@ const OrderDetails = () => {
                     />
                   </div>
                   <div className="flex flex-col ">
-                    <p className="text-4 font-regular">কুরিয়ারে পাঠানোর অপেক্ষায় </p>
-
+                    <p className="text-4 font-regular">
+                      কুরিয়ারে পাঠানোর অপেক্ষায়{" "}
+                    </p>
                   </div>
-                </div> 
+                </div>
 
-
-                                <div className="flex z-1 absolute top-120 left-2 gap-3">
+                <div className="flex z-1 absolute top-120 left-2 gap-3">
                   <div>
                     <img
                       src="\src\assets\cil-check-circle (1).png"
@@ -222,12 +221,10 @@ const OrderDetails = () => {
                   </div>
                   <div className="flex flex-col ">
                     <p className="text-4 font-regular">কুরিয়ারে আছে</p>
-
                   </div>
                 </div>
 
-
-                                                <div className="flex z-1 absolute top-150 left-2 gap-3">
+                <div className="flex z-1 absolute top-150 left-2 gap-3">
                   <div>
                     <img
                       src="\src\assets\cil-check-circle (1).png"
@@ -236,10 +233,8 @@ const OrderDetails = () => {
                   </div>
                   <div className="flex flex-col ">
                     <p className="text-4 font-regular">ডেলিভারি সম্পন্ন </p>
-
                   </div>
                 </div>
-
               </div>
             </div>
           </section>
